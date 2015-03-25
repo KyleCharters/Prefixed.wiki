@@ -12,11 +12,11 @@ Finally, you must create the use() method, which will be called when a player ch
 
 This code adds the parameter "-CAPNAME", which returns the player's name in uppercase.
 
-PrefixedAPI.addParameter(new PrefixedParameter("CAPNAME"){
-	@Override
-	public String use(Player player, String message){
-		return player.getName().toUpperCase();
-	}
-});
+	PrefixedAPI.addParameter(new PrefixedParameter("NAME"){
+		@Override
+		public String use(Player player, String message){
+			return player.getName().toUpperCase();
+		}
+	});
 
 Then, when the parameter "-CAPNAME" is defined in the prefixed config format node, it will place the players name in caps where the "-CAPNAME" parameter is.
