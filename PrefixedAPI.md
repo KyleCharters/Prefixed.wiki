@@ -6,7 +6,10 @@ When creating a parameter, you must define the parameter name inside the constru
 
 `new PrefixedParameter("Name goes here"){}`
 
-Finally, you must create the use() method, which will be called when a player chats, as long as it is defined in the Prefixed configuation.
+Finally, you must create the use(Player player, String message) method, which will be called when a player chats, as long as it is defined in the Prefixed configuation.
+
+
+##Example
 
 This code adds the parameter "-CAPNAME", which returns the player's name in uppercase.
 
