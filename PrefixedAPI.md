@@ -1,3 +1,5 @@
+![PrefixedAPI](http://i.imgur.com/UMTfsdx.png)
+
 To add a parameter to prefixed, simply call
 
 `PrefixedAPI.addParameter(PrefixedParameter parameter);`
