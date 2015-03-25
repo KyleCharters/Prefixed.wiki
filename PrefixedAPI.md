@@ -1,5 +1,3 @@
-<http://kylecharters.github.io/javadoc/prefixed/>
-
 To add a parameter to prefixed, simply call
 
 `PrefixedAPI.addParameter(PrefixedParameter parameter);`
@@ -20,3 +18,5 @@ This code adds the parameter "-CAPNAME", which returns the player's name in uppe
 	});
 
 Then, when the parameter "-CAPNAME" is defined in the prefixed config format node, it will place the players name in caps where the "-CAPNAME" parameter is.
+
+PrefixedAPI Javadoc: <http://kylecharters.github.io/javadoc/prefixed/>
