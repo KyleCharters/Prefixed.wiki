@@ -15,7 +15,7 @@ Finally, you must create the use(Player player, String message) method, which wi
 
 This code adds the parameter "-CAPNAME", which returns the player's name in uppercase.
 
-	PrefixedAPI.addParameter(new PrefixedParameter("NAME"){
+	PrefixedAPI.addParameter(new PrefixedParameter("CAPNAME"){
 		@Override
 		public String use(Player player, String message){
 			return player.getName().toUpperCase();
